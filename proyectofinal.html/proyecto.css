@@ -1,0 +1,56 @@
+/* Reset básico */
+body {
+  margin: 30vh;
+  height: 100vh;
+
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor del menú */
+.menu-container {
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  width: 250px;
+  text-align: center;
+  margin: 10vh;
+}
+
+/* Título */
+.menu-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Enlaces */
+.menu-container nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-container nav a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #34495e;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.menu-container nav a:hover {
+  background-color: #1abc9c;
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #2c3e50;
+  color: #fff;
+  text-align: center;
+  margin-top: 30px;
+  width: 100%;
+  size: 100%;
+}
